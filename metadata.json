@@ -1,0 +1,6 @@
+{
+  "name": "ÉlectroMarket - E-commerce Électroménager & High-Tech",
+  "description": "Site e-commerce inspiré des enseignes électroménager/high-tech avec catalogue produits, panier, paiement sécurisé, suivi de commande, espace client et gestion des stocks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
