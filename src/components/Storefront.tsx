@@ -29,6 +29,8 @@ export const Storefront: React.FC = () => {
 
   const categories = [
     { id: 'all', label: 'Tous les produits' },
+    { id: 'noel-fetes', label: 'Noel & Fetes' },
+    { id: 'idees-cadeaux', label: 'Idees cadeaux' },
     { id: 'gros-electromenager', label: 'Gros électroménager' },
     { id: 'petit-electromenager', label: 'Petit électroménager' },
     { id: 'tv-son', label: 'TV & Son' },
@@ -44,6 +46,8 @@ export const Storefront: React.FC = () => {
     { id: 'smartphone', title: 'Smartphones & objets connectés', desc: 'Mobiles, montres, accessoires', img: 'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=80' },
     { id: 'petit-electromenager', title: 'Petit électroménager', desc: 'Airfryer, café, aspirateurs', img: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80' },
     { id: 'cuisine-maison', title: 'Cuisine & maison', desc: 'Entretien, confort, quotidien', img: 'https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=900&q=80' },
+    { id: 'noel-fetes', title: 'Noel & Fetes', desc: 'Decorations, sapins, cadeaux', img: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=80' },
+    { id: 'idees-cadeaux', title: 'Idees cadeaux', desc: 'Tech, jeux, coffrets', img: 'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=80' },
   ];
 
   const deals = [...products].filter(p => p.originalPrice).sort((a, b) => ((b.originalPrice! - b.price) - (a.originalPrice! - a.price))).slice(0, 4);
@@ -51,6 +55,25 @@ export const Storefront: React.FC = () => {
   return (
     <div className="bg-gray-100">
       <Hero />
+
+      {/* Bandeau Noel */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">
+        <div className="rounded-2xl bg-gradient-to-r from-red-700 via-red-600 to-green-700 text-white p-5 sm:p-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 shadow-lg">
+          <div>
+            <div className="inline-flex items-center gap-2 bg-white/20 text-white text-xs font-bold px-3 py-1 rounded-full mb-2 uppercase tracking-wide">
+              Noel & Fetes
+            </div>
+            <h2 className="text-xl sm:text-2xl font-extrabold">Idees cadeaux & decorations de Noel</h2>
+            <p className="text-sm text-white/90 mt-1 max-w-2xl">Sapins, guirlandes, chocolats, cadeaux tech et bien plus. Livraison avant Noel garantie sur une selection de produits.</p>
+          </div>
+          <button
+            onClick={() => { setSelectedCategory('noel-fetes'); document.getElementById('catalogue')?.scrollIntoView({ behavior: 'smooth' }); }}
+            className="px-5 py-3 rounded-md bg-white text-red-700 font-semibold text-sm hover:bg-red-50 transition-colors whitespace-nowrap"
+          >
+            Voir les offres Noel
+          </button>
+        </div>
+      </section>
 
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
         <div className="flex items-center justify-between mb-4">

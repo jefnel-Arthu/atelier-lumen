@@ -70,7 +70,7 @@ interface StoreContextType {
 const StoreContext = createContext<StoreContextType | undefined>(undefined);
 
 const STORAGE_KEYS = {
-  PRODUCTS: 'electromarket_products_v2',
+  PRODUCTS: 'electromarket_products_v3',
   ORDERS: 'electromarket_orders_v1',
   NOTIFICATIONS: 'electromarket_notifications_v1',
   CUSTOMER: 'electromarket_customer_v1',

@@ -3,6 +3,8 @@ import { ShoppingCart, Bell, ShieldCheck, Search, User, MapPin, Menu, ChevronDow
 import { useStore } from '../context/StoreContext';
 
 const RAYONS = [
+  { id: 'noel-fetes', title: 'Noel & Fetes', items: ['Sapins', 'Decorations', 'Guirlandes', 'Cadeaux', 'Chocolats', 'Champagne'] },
+  { id: 'idees-cadeaux', title: 'Idees cadeaux', items: ['Tech', 'Jeux', 'Coffrets', 'Peluches', 'Puzzles', 'Livres'] },
   { id: 'gros-electromenager', title: 'Gros électroménager', items: ['Lave-linge', 'Sèche-linge', 'Lave-vaisselle', 'Réfrigérateur', 'Congélateur', 'Four & cuisson'] },
   { id: 'petit-electromenager', title: 'Petit électroménager', items: ['Café', 'Airfryer', 'Aspirateur', 'Fer à repasser', 'Robot cuisine', 'Beauté & bien-être'] },
   { id: 'tv-son', title: 'TV, image & son', items: ['Téléviseurs', 'Barres de son', 'Home cinéma', 'Casques audio', 'Enceintes', 'Photo'] },

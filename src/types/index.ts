@@ -12,7 +12,9 @@ export type ProductCategory =
   | 'tv-son'
   | 'informatique'
   | 'smartphone'
-  | 'cuisine-maison';
+  | 'cuisine-maison'
+  | 'noel-fetes'
+  | 'idees-cadeaux';
 
 export interface Product {
   id: string;
